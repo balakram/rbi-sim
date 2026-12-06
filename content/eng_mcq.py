@@ -1,0 +1,30 @@
+# English writing-skills drills (objective). The real Paper II is fully descriptive;
+# these short drills are for practice only and are not part of the mock paper pattern.
+S = 'single'
+Q = [
+ ('Grammar', S, 'easy', 1, 'Choose the correct sentence.',
+  ['Neither the manager nor his assistants was present.', 'Neither the manager nor his assistants were present.',
+   'Neither the manager or his assistants were present.', 'Neither the manager nor his assistants is present.'], 1,
+  'With "neither…nor", the verb agrees with the nearer subject ("assistants" → plural "were").'),
+ ('Grammar', S, 'easy', 1, 'Fill in the blank: The committee ___ divided in its opinion about the proposal.',
+  ['are', 'is', 'were being', 'have'], 0, 'When members of a collective noun act individually (disagree among themselves), a plural verb is used.'),
+ ('Grammar', S, 'medium', 1, 'Identify the error: "Hardly had he reached the station (A) / than the train (B) / left the platform (C) / on time. (D)"',
+  ['A', 'B', 'C', 'D'], 1, '"Hardly … when", not "hardly … than". "No sooner … than" is the other pair.'),
+ ('Vocabulary', S, 'easy', 1, 'Choose the word closest in meaning to "prudent".', ['Reckless', 'Careful', 'Generous', 'Hasty'], 1, 'Prudent = acting with care and thought for the future.'),
+ ('Vocabulary', S, 'easy', 1, 'Choose the antonym of "augment".', ['Increase', 'Diminish', 'Supplement', 'Expand'], 1, 'Augment = increase; the opposite is diminish.'),
+ ('Vocabulary', S, 'medium', 1, 'Choose the correctly spelt word.', ['Accomodation', 'Acommodation', 'Accommodation', 'Accommadation'], 2, 'Double c, double m.'),
+ ('Usage', S, 'medium', 1, 'Which phrase best replaces the wordy expression: "in view of the fact that"?', ['Despite', 'Because', 'Although', 'Unless'], 1, 'Concise writing replaces wordy phrases with single words.'),
+ ('Usage', S, 'medium', 1, 'Choose the most appropriate formal closing for a letter that begins "Dear Sir/Madam".',
+  ['Yours truly,', 'Yours faithfully,', 'Cheers,', 'Best wishes,'], 1, 'British-style convention: "Dear Sir/Madam" → "Yours faithfully"; "Dear Mr Rao" → "Yours sincerely".'),
+ ('Precis', S, 'medium', 1, 'A precis should normally be about what fraction of the original passage?',
+  ['Half', 'One-third', 'Two-thirds', 'One-tenth'], 1, 'The usual guideline is about one-third, unless a word limit is given.'),
+ ('Precis', S, 'medium', 1, 'Which of these should a precis include?',
+  ['Examples and illustrations from the passage', 'The writer\'s central argument in your own words', 'Your own opinion on the topic', 'Direct quotations'], 1,
+  'A precis keeps the main idea and essential supporting points, in your own words, without examples, quotes or personal views.'),
+ ('Reading', S, 'medium', 1, 'In a reading comprehension answer, "infer" means you should:',
+  ['Copy the relevant sentence', 'Draw a conclusion the passage supports but does not state directly', 'Give your own unrelated opinion', 'Summarise the whole passage'], 1,
+  'Inference questions need a conclusion that follows from the text.'),
+ ('Grammar', S, 'hard', 1, 'Choose the correct sentence.',
+  ['The data shows that inflation has eased.', 'The data shows that inflation have eased.', 'The datas show that inflation has eased.', 'The data showing that inflation has eased.'], 0,
+  '"Data" is widely accepted with a singular verb in modern usage (plural also acceptable in formal writing); the other options contain clear errors.'),
+]

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RBI Grade B Practice Simulator — Phase II &amp; III</title>
+  <meta name="description" content="Independent RBI Grade B Phase II and Phase III practice simulator: CBT-style objective tests, timed descriptive answer writing with AI feedback, interview practice and analytics.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%231d4f91'/><text x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='white'>GB</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="boot" class="boot">Loading simulator…</div>
+
+  <!-- Dashboard shell -->
+  <div id="shell" class="shell" hidden>
+    <header class="topbar">
+      <button class="icon menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <a class="brand" href="#/"><span class="brand-mark">GB</span><span><b>Grade B Practice Simulator</b><small>Phase II &amp; Phase III</small></span></a>
+      <span class="mode-pill" id="modePill"></span>
+      <div class="user-box" id="userBox"></div>
+    </header>
+    <div class="layout">
+      <nav class="sidebar" id="sidebar">
+        <a href="#/" data-nav="dashboard">Dashboard</a>
+        <div class="nav-group">Phase II</div>
+        <a href="#/objective" data-nav="objective">Objective practice</a>
+        <a href="#/descriptive" data-nav="descriptive">Descriptive practice</a>
+        <a href="#/mock" data-nav="mock">Full-length mock tests</a>
+        <a href="#/sectional" data-nav="sectional">Sectional tests</a>
+        <a href="#/pyq" data-nav="pyq">Previous year questions</a>
+        <div class="nav-group">Phase III</div>
+        <a href="#/interview" data-nav="interview">Interview preparation</a>
+        <div class="nav-group">My work</div>
+        <a href="#/history" data-nav="history">Answer writing history</a>
+        <a href="#/analytics" data-nav="analytics">Performance analytics</a>
+        <a href="#/bank" data-nav="bank">Question bank</a>
+        <a href="#/settings" data-nav="settings">Settings</a>
+        <a href="#/admin" data-nav="admin" id="navAdmin" hidden>Admin panel</a>
+      </nav>
+      <main id="main" class="main"></main>
+    </div>
+    <footer class="disclaimer">Independent RBI Grade B Practice Simulator – Not affiliated with the Reserve Bank of India. Practice questions are written for this simulator; AI scores are practice estimates, not official marks.</footer>
+  </div>
+
+  <!-- Examination workspace (no navigation, no distractions) -->
+  <div id="exam" class="exam" hidden></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
